@@ -79,7 +79,7 @@ Hey there! Hope You are Doing Great 👋
 ![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=codeOrbit)
 ![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=Lintless)
 ![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=Clariata-Altaboss)
-![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=Authentication-Blueprints)
+![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=ChatPulse)
 
 ## Statistics
 
