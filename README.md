@@ -76,7 +76,7 @@ Hey there! Hope You are Doing Great 👋
 
 ## Mostly Used Repositories
 
-![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=PromptOps)
+![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=EdFry)
 ![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=Lintless)
 ![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=Clariata-Altaboss)
 ![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=ChatPulse)
