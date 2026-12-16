@@ -76,9 +76,10 @@ Hey there! Hope You are Doing Great 👋
 
 ## Mostly Used Repositories
 
-![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=Microservices-Java-Spring)
-![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=facebook)
-![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=EdFry)
+![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=codeOrbit)
+![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=oddMania2.0)
+![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=Clariata-Altaboss)
+![Readme Card](https://readme-stats-fast.vercel.app/api/pin/?username=HassanSj&repo=Authentication-Blueprints)
 
 ## Statistics
 
