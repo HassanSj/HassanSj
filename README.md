@@ -98,7 +98,7 @@ If you have a suggestion that would make this better, please fork the repo and c
 <a href="https://www.buymeacoffee.com/hassansajjad"> 
 <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="hassansajjad" />
 </a>
-<a href="https://www.patreon.com/c/HassanSajjad">
+<a href="https://patreon.com/HassanSajjad?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink">
 	<img src="https://c5.patreon.com/external/logo/become_a_patron_button@2x.png" height="50" width="210" style="border-radius: 10px" alt="hassansajjad"/>
 </a>
 
