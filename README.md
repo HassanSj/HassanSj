@@ -102,10 +102,6 @@ If you have a suggestion that would make this better, please fork the repo and c
 	<img src="https://c5.patreon.com/external/logo/become_a_patron_button@2x.png" height="50" width="210" style="border-radius: 10px" alt="hassansajjad"/>
 </a>
 
-## Rewards
-
-<p align="left"><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=HassanSj" alt="HassanSj" /></a></p>
-
 ## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org)
