@@ -71,7 +71,12 @@ Hey there! Hope You are Doing Great 👋
 <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>
 </p>
 
-[![Top Langs](https://readme-stats-fast.vercel.app/api/top-langs/?username=HassanSj&layout=compact)](https://github.com/HassanSj)
+<a href="https://github.com/Pranesh-2005/github-readme-stats-fast">
+ <img height=200 align="center" src="https://readme-stats-fast.vercel.app/api/top-langs/?username=HassanSj&layout=compact&langs_count=4&card_width=320" />
+</a>
+<a href="https://github.com/Pranesh-2005/github-readme-stats-fast">
+  <img height=200 align="center" src="https://github-readme-stats-fast.vercel.app/api/wakatime?username=@e61a7026-0d47-4ba6-96fa-c4b3857ece8f&layout=compact&langs_count=8&card_width=320" />
+</a>
 
 
 ## Mostly Used Repositories
